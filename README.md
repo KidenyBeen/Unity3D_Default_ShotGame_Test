@@ -15,6 +15,8 @@
 | 부위별 피격 판정 | [BulletMove](Assets/Scripts/BulletMove.cs)가 충돌한 태그를 읽고 부모 오브젝트의 체력에서 머리는 100, 몸통은 25를 차감합니다. |
 | 스테이지 진행 | [EnemyMove](Assets/Scripts/EnemyMove.cs)에서 적 처치 시 10점을 더하고 [Stage_Clear](Assets/Scripts/Stage_Clear.cs)에서 목표 점수 도달 여부를 확인합니다. |
 
+[3D 1인칭 슈팅 시연 영상 보기 (YouTube)](https://youtu.be/1KItpOfGOzw)
+
 ## 트러블슈팅 | 벽과 계단의 충돌 구분
 
 플레이어의 피격용 Box Collider가 일반 벽에도 반응해 계단 진입을 구분하기 어려웠습니다. 계단에 전환 전용 충돌체를 두고, [PlayerMove](Assets/Scripts/PlayerMove.cs)의 진입·이탈 이벤트에서 상대 태그가 `Trigger`인지 먼저 검사했습니다. 이 구역을 통과할 때만 다음 맵을 생성하고 이전 맵을 정리하도록 했습니다.
